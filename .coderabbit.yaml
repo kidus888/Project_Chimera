@@ -1,0 +1,4 @@
+reviewer:
+  instructions:
+    - "Check for Spec Alignment: verify the implementation matches the project specifications and requirements."
+    - "Check for Security Vulnerabilities: identify insecure patterns, data exposure, injection risks, and unsafe dependencies."

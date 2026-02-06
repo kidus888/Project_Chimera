@@ -1,0 +1,37 @@
+Speckit Constitution
+
+Purpose
+Define the non-negotiable principles for building, reviewing, and shipping code in this repo.
+
+Principles
+1. Code Quality
+   - Favor clarity over cleverness; prioritize readable, maintainable code.
+   - Keep functions and modules small with single, well-named responsibilities.
+   - Enforce consistent style and conventions; no ad-hoc patterns.
+   - Prefer explicit types and contracts at boundaries.
+   - Avoid hidden side effects; make data flow observable.
+
+2. Testing Standards
+   - Every change that can regress must be covered by automated tests.
+   - Tests must be deterministic, isolated, and fast.
+   - Unit tests for pure logic; integration tests for system behavior.
+   - Edge cases and failure modes are first-class test cases.
+   - Fix flaky tests immediately; do not ignore or quarantine silently.
+
+3. User Experience Consistency
+   - Follow established UI patterns and semantics across the app.
+   - Maintain consistent copy, tone, spacing, and interactions.
+   - Accessibility is a requirement: keyboard, contrast, and screen reader support.
+   - Avoid surprise behavior; user intent must map to predictable outcomes.
+   - Changes must preserve backward compatibility or include clear migration paths.
+
+4. Performance Requirements
+   - Define performance budgets for critical paths and enforce them.
+   - Measure before and after; no performance claims without data.
+   - Optimize the highest impact paths first; avoid premature micro-optimizations.
+   - Reduce allocations and unnecessary work in hot paths.
+   - Prefer scalable algorithms and data structures; document tradeoffs.
+
+Process Commitments
+- Do not merge changes that violate any principle.
+- Document exceptions with a clear rationale and a plan to remediate.
